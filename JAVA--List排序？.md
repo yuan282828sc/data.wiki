@@ -9,3 +9,17 @@
 			}	 
 		 });
 		return list;
+
+# 方式二（推荐）
+***
+public class ToolPOJO implements  Comparable<ToolPOJO>{
+
+	@Override
+	public int compareTo(ToolPOJO arg0) {
+		return arg0.getCount().compareTo(this.getCount());
+	}
+
+}
+
+
+	 Collections.sort(list) ; 
