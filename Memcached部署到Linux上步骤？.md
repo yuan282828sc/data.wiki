@@ -16,7 +16,7 @@ make install
 
 
 javaTest:
-
+http://www.runoob.com/try/download/spymemcached-2.10.3.jar
 
 @Test
 	public void testConnect(){
