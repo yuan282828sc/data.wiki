@@ -1,3 +1,5 @@
+### http://www.cnblogs.com/chenkaideng/p/4901399.html
+
 RabbitMQ是基于Erlang的，所以首先必须配置Erlang环境。
 解压下载的Erlang环境的gz包  tar zxcf  *.tar.gz
 cd 进入解压出来的文件夹
