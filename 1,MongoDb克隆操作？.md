@@ -6,3 +6,7 @@ db.cloneDatabase(“127.0.0.1”);
 6、从指定的机器上复制指定数据库数据到某个数据库
 db.copyDatabase("mydb", "temp", "127.0.0.1");
 将本机的mydb的数据复制到temp数据库中
+
+
+最终检验版：> db.copyDatabase("dummy","dummy","10.179.175.245");
+
